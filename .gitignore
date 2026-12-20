@@ -1,0 +1,8 @@
+Idea-docs
+node_modules
+dist
+test-results
+playwright-report
+demo
+.vercel
+.vercelignore
